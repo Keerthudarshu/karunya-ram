@@ -4345,6 +4345,511 @@ flexibility(document.documentElement);
     <link rel="icon" href="/logo/karunya ram (5).png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/logo/karunya ram (5).png" />
     <meta name="msapplication-TileImage" content="/logo/karunya ram (5).png" />
+    <style id="kr-empowerment-styles">
+        #kr-empowerment {
+            width: 100%;
+            background: linear-gradient(180deg, #faf7f2 0%, #ffffff 55%, #f7f3ec 100%);
+            padding: 84px 24px 92px;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+            font-family: "DM Sans", "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            border-top: 1px solid rgba(174, 149, 113, 0.25);
+            border-bottom: 1px solid rgba(174, 149, 113, 0.25);
+        }
+
+        #kr-empowerment *,
+        #kr-empowerment *::before,
+        #kr-empowerment *::after {
+            box-sizing: border-box;
+        }
+
+        #kr-empowerment .kr-empower-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #kr-empowerment .kr-empower-header {
+            max-width: 860px;
+            margin: 0 auto 48px;
+            text-align: center;
+        }
+
+        #kr-empowerment .kr-empower-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 7px 18px;
+            border-radius: 999px;
+            border: 1px solid rgba(174, 149, 113, 0.55);
+            background: rgba(174, 149, 113, 0.1);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #7c623d !important;
+            margin-bottom: 20px;
+        }
+
+        #kr-empowerment .kr-empower-eyebrow::before,
+        #kr-empowerment .kr-empower-eyebrow::after {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #ae9571;
+            display: inline-block;
+        }
+
+        #kr-empowerment .kr-empower-title {
+            font-family: "Big Shoulders Display", "Poppins", sans-serif !important;
+            font-size: clamp(34px, 5vw, 56px) !important;
+            font-weight: 700 !important;
+            line-height: 1.08 !important;
+            letter-spacing: 0.02em;
+            color: #14110e !important;
+            margin: 0 0 22px !important;
+        }
+
+        #kr-empowerment .kr-empower-divider {
+            width: 72px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ae9571, transparent);
+            margin: 0 auto 24px;
+            border-radius: 999px;
+        }
+
+        #kr-empowerment .kr-empower-desc {
+            font-size: 16.5px;
+            line-height: 1.8;
+            color: #2b2620 !important;
+            margin: 0 0 16px;
+            text-align: center;
+        }
+
+        #kr-empowerment .kr-empower-desc:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 4 Focus Pillars */
+        #kr-empowerment .kr-pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 0 auto 60px;
+        }
+
+        #kr-empowerment .kr-pillar-card {
+            background: #ffffff;
+            border: 1px solid rgba(174, 149, 113, 0.3);
+            border-radius: 14px;
+            padding: 24px 20px;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(20, 17, 14, 0.04);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        #kr-empowerment .kr-pillar-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 32px rgba(174, 149, 113, 0.16);
+            border-color: #ae9571;
+        }
+
+        #kr-empowerment .kr-pillar-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(174, 149, 113, 0.12);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 14px;
+        }
+
+        #kr-empowerment .kr-pillar-icon svg,
+        #kr-empowerment .kr-pillar-icon svg * {
+            width: 24px;
+            height: 24px;
+            fill: none !important;
+            stroke: #8c7048 !important;
+            stroke-width: 1.85;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        #kr-empowerment .kr-pillar-title {
+            font-size: 16px !important;
+            font-weight: 700 !important;
+            line-height: 1.3 !important;
+            color: #14110e !important;
+            margin: 0 0 8px !important;
+        }
+
+        #kr-empowerment .kr-pillar-text {
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: #3d362e !important;
+            margin: 0;
+        }
+
+        /* Story Groups */
+        #kr-empowerment .kr-gallery-group {
+            margin-bottom: 52px;
+        }
+
+        #kr-empowerment .kr-gallery-group:last-of-type {
+            margin-bottom: 0;
+        }
+
+        #kr-empowerment .kr-group-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 16px;
+            padding-bottom: 14px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid rgba(174, 149, 113, 0.35);
+            flex-wrap: wrap;
+        }
+
+        #kr-empowerment .kr-group-title {
+            font-family: "Big Shoulders Display", "Poppins", sans-serif !important;
+            font-size: clamp(24px, 3vw, 32px) !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.02em;
+            color: #14110e !important;
+            margin: 0 !important;
+            line-height: 1.15 !important;
+        }
+
+        #kr-empowerment .kr-group-subtitle {
+            font-size: 14px;
+            color: #5c5144 !important;
+            margin: 0;
+            max-width: 520px;
+        }
+
+        #kr-empowerment .kr-gallery-row-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        #kr-empowerment .kr-gallery-row-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        #kr-empowerment .kr-photo-card {
+            background: #ffffff;
+            border: 1px solid rgba(174, 149, 113, 0.25);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 28px rgba(20, 17, 14, 0.06);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            margin: 0;
+        }
+
+        #kr-empowerment .kr-photo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 40px rgba(20, 17, 14, 0.11);
+            border-color: #ae9571;
+        }
+
+        #kr-empowerment .kr-photo-trigger {
+            position: relative;
+            display: block;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            border: 0;
+            background: #ece6dc;
+            cursor: pointer;
+            overflow: hidden;
+            text-align: left;
+        }
+
+        #kr-empowerment .kr-photo-trigger--tall {
+            aspect-ratio: 3 / 4;
+        }
+
+        #kr-empowerment .kr-photo-trigger--wide {
+            aspect-ratio: 4 / 5;
+        }
+
+        #kr-empowerment .kr-photo-trigger img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        #kr-empowerment .kr-photo-card:hover .kr-photo-trigger img {
+            transform: scale(1.035);
+        }
+
+        #kr-empowerment .kr-photo-zoom-hint {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: rgba(20, 17, 14, 0.72);
+            backdrop-filter: blur(4px);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.9;
+            transition: background 0.25s ease, transform 0.25s ease;
+        }
+
+        #kr-empowerment .kr-photo-card:hover .kr-photo-zoom-hint {
+            background: rgba(174, 149, 113, 0.95);
+            transform: scale(1.08);
+        }
+
+        #kr-empowerment .kr-photo-zoom-hint svg,
+        #kr-empowerment .kr-photo-zoom-hint svg * {
+            width: 16px;
+            height: 16px;
+            fill: none !important;
+            stroke: #ffffff !important;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        #kr-empowerment .kr-photo-caption {
+            padding: 20px 22px 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+
+        #kr-empowerment .kr-photo-tag {
+            align-self: flex-start;
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #7c623d !important;
+            background: rgba(174, 149, 113, 0.13);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+
+        #kr-empowerment .kr-photo-title {
+            font-size: 18px !important;
+            font-weight: 700 !important;
+            line-height: 1.3 !important;
+            color: #14110e !important;
+            margin: 0 !important;
+        }
+
+        #kr-empowerment .kr-photo-text {
+            font-size: 14.5px;
+            line-height: 1.65;
+            color: #363029 !important;
+            margin: 0;
+        }
+
+        /* Lightbox */
+        #kr-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 999999;
+            background: rgba(12, 10, 8, 0.92);
+            backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        #kr-lightbox.is-open {
+            display: flex;
+        }
+
+        #kr-lightbox .kr-lb-dialog {
+            position: relative;
+            max-width: 920px;
+            width: 100%;
+            max-height: 92vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        #kr-lightbox .kr-lb-img-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-height: 74vh;
+            width: 100%;
+        }
+
+        #kr-lightbox .kr-lb-img {
+            max-width: 100%;
+            max-height: 74vh;
+            width: auto;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+            object-fit: contain;
+        }
+
+        #kr-lightbox .kr-lb-meta {
+            text-align: center;
+            max-width: 680px;
+        }
+
+        #kr-lightbox .kr-lb-title {
+            font-size: 19px !important;
+            font-weight: 700 !important;
+            color: #ffffff !important;
+            margin: 0 0 6px !important;
+            line-height: 1.3 !important;
+        }
+
+        #kr-lightbox .kr-lb-desc {
+            font-size: 14.5px;
+            line-height: 1.6;
+            color: #e6dfd5 !important;
+            margin: 0;
+        }
+
+        #kr-lightbox .kr-lb-counter {
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #d4b98d !important;
+            margin-top: 8px;
+        }
+
+        #kr-lightbox .kr-lb-close,
+        #kr-lightbox .kr-lb-nav {
+            position: fixed;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: rgba(20, 17, 14, 0.7);
+            color: #ffffff !important;
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s ease, border-color 0.2s ease;
+            padding: 0;
+        }
+
+        #kr-lightbox .kr-lb-close:hover,
+        #kr-lightbox .kr-lb-nav:hover {
+            background: #ae9571;
+            border-color: #ae9571;
+        }
+
+        #kr-lightbox .kr-lb-close {
+            top: 20px;
+            right: 20px;
+        }
+
+        #kr-lightbox .kr-lb-prev {
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        #kr-lightbox .kr-lb-next {
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        #kr-lightbox button svg,
+        #kr-lightbox button svg * {
+            width: 22px;
+            height: 22px;
+            fill: none !important;
+            stroke: #ffffff !important;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Responsive */
+        @media (max-width: 980px) {
+            #kr-empowerment {
+                padding: 64px 20px 72px;
+            }
+
+            #kr-empowerment .kr-pillars-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+                margin-bottom: 48px;
+            }
+
+            #kr-empowerment .kr-gallery-row-3 {
+                gap: 18px;
+            }
+
+            #kr-empowerment .kr-gallery-row-2 {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 720px) {
+            #kr-empowerment {
+                padding: 52px 16px 60px;
+            }
+
+            #kr-empowerment .kr-empower-desc {
+                font-size: 15.5px;
+                line-height: 1.7;
+            }
+
+            #kr-empowerment .kr-pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            #kr-empowerment .kr-gallery-row-3,
+            #kr-empowerment .kr-gallery-row-2 {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            #kr-empowerment .kr-group-head {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+
+            #kr-lightbox .kr-lb-nav {
+                width: 38px;
+                height: 38px;
+                bottom: 20px;
+                top: auto;
+                transform: none;
+            }
+
+            #kr-lightbox .kr-lb-prev {
+                left: calc(50% - 48px);
+            }
+
+            #kr-lightbox .kr-lb-next {
+                right: calc(50% - 48px);
+            }
+        }
+    </style>
 </head>
 
 <body
@@ -5320,6 +5825,234 @@ flexibility(document.documentElement);
                 </div>
             </div>
         </div>
+
+        <!-- Empowering Lives Through Education, Equality & Civic Awareness Section -->
+        <section id="kr-empowerment" aria-labelledby="kr-empowerment-heading">
+            <div class="kr-empower-inner">
+                <div class="kr-empower-header">
+                    <span class="kr-empower-eyebrow">Civic Awareness &amp; Community Empowerment</span>
+                    <h2 id="kr-empowerment-heading" class="kr-empower-title">
+                        Empowering Lives Through Education, Equality &amp; Civic Awareness
+                    </h2>
+                    <div class="kr-empower-divider" aria-hidden="true"></div>
+                    <p class="kr-empower-desc">
+                        We are committed to building an empowered, educated, and socially responsible society by promoting
+                        women's rights, gender equality, and awareness of fundamental rights. Through mentoring, guidance,
+                        and motivation, we encourage individuals to understand their constitutional rights and
+                        responsibilities, including the importance of exercising their right to vote upon reaching the age
+                        of 18.
+                    </p>
+                    <p class="kr-empower-desc">
+                        We strongly believe that basic education is essential for every individual and serves as the
+                        foundation for personal growth and social development. Through every opportunity to serve our
+                        communities, we strive to inspire positive change, promote equal opportunities, and build a more
+                        inclusive, informed, and progressive India.
+                    </p>
+                </div>
+
+                <div class="kr-pillars-grid">
+                    <div class="kr-pillar-card">
+                        <div class="kr-pillar-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="kr-pillar-title">Women's Rights &amp; Equality</h3>
+                        <p class="kr-pillar-text">Promoting gender equality, dignity, and equal opportunities for every woman across society.</p>
+                    </div>
+
+                    <div class="kr-pillar-card">
+                        <div class="kr-pillar-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="kr-pillar-title">Basic Education for All</h3>
+                        <p class="kr-pillar-text">Championing foundational learning as the cornerstone of personal growth and social development.</p>
+                    </div>
+
+                    <div class="kr-pillar-card">
+                        <div class="kr-pillar-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="M9 12l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="kr-pillar-title">Constitutional Rights</h3>
+                        <p class="kr-pillar-text">Mentoring individuals to understand fundamental rights, civic duties, and social responsibility.</p>
+                    </div>
+
+                    <div class="kr-pillar-card">
+                        <div class="kr-pillar-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 11l3 3L22 4"></path>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                        </div>
+                        <h3 class="kr-pillar-title">Right to Vote at 18</h3>
+                        <p class="kr-pillar-text">Motivating young citizens to participate actively in democracy by exercising their vote at 18.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Group 1: Advocacy & Civic Engagement -->
+                <div class="kr-gallery-group">
+                    <div class="kr-group-head">
+                        <h3 class="kr-group-title">Advocacy &amp; Civic Engagement</h3>
+                        <p class="kr-group-subtitle">Presenting community priorities and building collaborative dialogue toward inclusive, informed change.</p>
+                    </div>
+                    <div class="kr-gallery-row-3">
+                        <figure class="kr-photo-card">
+                            <button type="button" class="kr-photo-trigger kr-photo-trigger--tall"
+                                data-lb-index="0"
+                                data-lb-src="image/empowerment/civic-representation.jpg"
+                                data-lb-title="Presenting Community Priorities"
+                                data-lb-desc="Sharing a formal representation highlighting community needs, education access, and equal opportunity initiatives."
+                                aria-label="View full photo: Presenting Community Priorities">
+                                <img loading="lazy" decoding="async"
+                                    src="image/empowerment/civic-representation.jpg"
+                                    alt="Karunya presenting a formal representation letter highlighting community empowerment initiatives"
+                                    style="object-position: center 20%;" />
+                                <span class="kr-photo-zoom-hint" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="11" cy="11" r="7"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                                    </svg>
+                                </span>
+                            </button>
+                            <figcaption class="kr-photo-caption">
+                                <span class="kr-photo-tag">Advocacy</span>
+                                <h4 class="kr-photo-title">Presenting Community Priorities</h4>
+                                <p class="kr-photo-text">Sharing a formal representation highlighting community needs, education access, and equal opportunity initiatives.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="kr-photo-card">
+                            <button type="button" class="kr-photo-trigger kr-photo-trigger--tall"
+                                data-lb-index="1"
+                                data-lb-src="image/empowerment/civic-dialogue.jpg"
+                                data-lb-title="Meaningful Policy Discussion"
+                                data-lb-desc="Engaging in focused dialogue to build support for civic awareness, women's welfare, and inclusive growth."
+                                aria-label="View full photo: Meaningful Policy Discussion">
+                                <img loading="lazy" decoding="async"
+                                    src="image/empowerment/civic-dialogue.jpg"
+                                    alt="Focused discussion reviewing a community representation document"
+                                    style="object-position: center 24%;" />
+                                <span class="kr-photo-zoom-hint" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="11" cy="11" r="7"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                                    </svg>
+                                </span>
+                            </button>
+                            <figcaption class="kr-photo-caption">
+                                <span class="kr-photo-tag">Dialogue</span>
+                                <h4 class="kr-photo-title">Meaningful Policy Discussion</h4>
+                                <p class="kr-photo-text">Engaging in focused dialogue to build support for civic awareness, women's welfare, and inclusive growth.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="kr-photo-card">
+                            <button type="button" class="kr-photo-trigger kr-photo-trigger--tall"
+                                data-lb-index="2"
+                                data-lb-src="image/empowerment/civic-collaboration.jpg"
+                                data-lb-title="Strengthening Shared Commitment"
+                                data-lb-desc="Partnering with public representatives to turn grassroots voices into constructive, community-focused action."
+                                aria-label="View full photo: Strengthening Shared Commitment">
+                                <img loading="lazy" decoding="async"
+                                    src="image/empowerment/civic-collaboration.jpg"
+                                    alt="Warm handshake symbolizing collaboration for community welfare and civic awareness"
+                                    style="object-position: center 36%;" />
+                                <span class="kr-photo-zoom-hint" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="11" cy="11" r="7"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                                    </svg>
+                                </span>
+                            </button>
+                            <figcaption class="kr-photo-caption">
+                                <span class="kr-photo-tag">Collaboration</span>
+                                <h4 class="kr-photo-title">Strengthening Shared Commitment</h4>
+                                <p class="kr-photo-text">Partnering with public representatives to turn grassroots voices into constructive, community-focused action.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Gallery Group 2: Grassroots Women's Outreach -->
+                <div class="kr-gallery-group">
+                    <div class="kr-group-head">
+                        <h3 class="kr-group-title">Grassroots Women's Outreach</h3>
+                        <p class="kr-group-subtitle">Sitting alongside communities to listen, guide, and inspire equal opportunities and positive social change.</p>
+                    </div>
+                    <div class="kr-gallery-row-2">
+                        <figure class="kr-photo-card">
+                            <button type="button" class="kr-photo-trigger kr-photo-trigger--wide"
+                                data-lb-index="3"
+                                data-lb-src="image/empowerment/community-gathering.jpg"
+                                data-lb-title="Connecting at the Grassroots"
+                                data-lb-desc="Sitting alongside women in the community to encourage open dialogue on rights, equality, and mutual empowerment."
+                                aria-label="View full photo: Connecting at the Grassroots">
+                                <img loading="lazy" decoding="async"
+                                    src="image/empowerment/community-gathering.jpg"
+                                    alt="Karunya interacting with a large gathering of women in pink sarees under a community canopy"
+                                    style="object-position: center 42%;" />
+                                <span class="kr-photo-zoom-hint" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="11" cy="11" r="7"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                                    </svg>
+                                </span>
+                            </button>
+                            <figcaption class="kr-photo-caption">
+                                <span class="kr-photo-tag">Women's Rights</span>
+                                <h4 class="kr-photo-title">Connecting at the Grassroots</h4>
+                                <p class="kr-photo-text">Sitting alongside women in the community to encourage open dialogue on rights, equality, and mutual empowerment.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="kr-photo-card">
+                            <button type="button" class="kr-photo-trigger kr-photo-trigger--wide"
+                                data-lb-index="4"
+                                data-lb-src="image/empowerment/community-listening.jpg"
+                                data-lb-title="Listening, Mentoring &amp; Inspiring"
+                                data-lb-desc="Hearing firsthand experiences and motivating communities to champion education, self-reliance, and positive change."
+                                aria-label="View full photo: Listening, Mentoring and Inspiring">
+                                <img loading="lazy" decoding="async"
+                                    src="image/empowerment/community-listening.jpg"
+                                    alt="Karunya listening closely to women community members during a grassroots outreach gathering"
+                                    style="object-position: center 72%;" />
+                                <span class="kr-photo-zoom-hint" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="11" cy="11" r="7"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                                    </svg>
+                                </span>
+                            </button>
+                            <figcaption class="kr-photo-caption">
+                                <span class="kr-photo-tag">Outreach</span>
+                                <h4 class="kr-photo-title">Listening, Mentoring &amp; Inspiring</h4>
+                                <p class="kr-photo-text">Hearing firsthand experiences and motivating communities to champion education, self-reliance, and positive change.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <div class="elementor-element elementor-element-a96d832 e-con-full e-flex e-con e-parent" data-id="a96d832"
             data-element_type="container"
             data-settings="{&quot;background_background&quot;:&quot;slideshow&quot;,&quot;background_slideshow_gallery&quot;:[{&quot;id&quot;:782,&quot;url&quot;:&quot;https:\/\/www.siddahmed.com\/wp-content\/uploads\/2024\/10\/IMG_4610-scaled.webp&quot;}],&quot;background_slideshow_loop&quot;:&quot;yes&quot;,&quot;background_slideshow_slide_duration&quot;:5000,&quot;background_slideshow_slide_transition&quot;:&quot;fade&quot;,&quot;background_slideshow_transition_duration&quot;:500}">
@@ -6122,6 +6855,102 @@ flexibility(document.documentElement);
             var t, e = location.hash.substring(1);
             /^[A-z0-9_-]+$/.test(e) && (t = document.getElementById(e)) && (/^(?:a|select|input|button|textarea)$/i.test(t.tagName) || (t.tabIndex = -1), t.focus())
         }, !1);
+    </script>
+    <div id="kr-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image preview">
+        <button type="button" class="kr-lb-close" aria-label="Close preview">
+            <svg viewBox="0 0 24 24">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <button type="button" class="kr-lb-nav kr-lb-prev" aria-label="Previous image">
+            <svg viewBox="0 0 24 24">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <div class="kr-lb-dialog">
+            <div class="kr-lb-img-wrap">
+                <img class="kr-lb-img" src="" alt="" />
+            </div>
+            <div class="kr-lb-meta">
+                <h4 class="kr-lb-title"></h4>
+                <p class="kr-lb-desc"></p>
+                <div class="kr-lb-counter"></div>
+            </div>
+        </div>
+        <button type="button" class="kr-lb-nav kr-lb-next" aria-label="Next image">
+            <svg viewBox="0 0 24 24">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+    <script id="kr-empowerment-lightbox-js">
+        (function () {
+            var triggers = Array.prototype.slice.call(document.querySelectorAll('#kr-empowerment .kr-photo-trigger'));
+            var lightbox = document.getElementById('kr-lightbox');
+            if (!triggers.length || !lightbox) return;
+
+            var imgEl = lightbox.querySelector('.kr-lb-img');
+            var titleEl = lightbox.querySelector('.kr-lb-title');
+            var descEl = lightbox.querySelector('.kr-lb-desc');
+            var counterEl = lightbox.querySelector('.kr-lb-counter');
+            var closeBtn = lightbox.querySelector('.kr-lb-close');
+            var prevBtn = lightbox.querySelector('.kr-lb-prev');
+            var nextBtn = lightbox.querySelector('.kr-lb-next');
+            var currentIndex = 0;
+            var lastFocus = null;
+
+            function render(idx) {
+                currentIndex = (idx + triggers.length) % triggers.length;
+                var item = triggers[currentIndex];
+                imgEl.src = item.getAttribute('data-lb-src');
+                imgEl.alt = item.querySelector('img') ? item.querySelector('img').alt : '';
+                titleEl.textContent = item.getAttribute('data-lb-title') || '';
+                descEl.textContent = item.getAttribute('data-lb-desc') || '';
+                counterEl.textContent = (currentIndex + 1) + ' / ' + triggers.length;
+            }
+
+            function open(idx) {
+                lastFocus = document.activeElement;
+                render(idx);
+                lightbox.classList.add('is-open');
+                lightbox.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+                closeBtn.focus();
+            }
+
+            function close() {
+                lightbox.classList.remove('is-open');
+                lightbox.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+                if (lastFocus && typeof lastFocus.focus === 'function') {
+                    lastFocus.focus();
+                }
+            }
+
+            triggers.forEach(function (btn, idx) {
+                btn.addEventListener('click', function () {
+                    open(idx);
+                });
+            });
+
+            closeBtn.addEventListener('click', close);
+            prevBtn.addEventListener('click', function () { render(currentIndex - 1); });
+            nextBtn.addEventListener('click', function () { render(currentIndex + 1); });
+
+            lightbox.addEventListener('click', function (e) {
+                if (e.target === lightbox || e.target.classList.contains('kr-lb-img-wrap')) {
+                    close();
+                }
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (!lightbox.classList.contains('is-open')) return;
+                if (e.key === 'Escape') close();
+                else if (e.key === 'ArrowLeft') render(currentIndex - 1);
+                else if (e.key === 'ArrowRight') render(currentIndex + 1);
+            });
+        })();
     </script>
 </body>
 
